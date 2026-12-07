@@ -1,4 +1,4 @@
-[90]{title,file,type}:
+[92]{title,file,type}:
 Vinayahar,Vinayahar01.jpeg,image
 Periyava01,Periyava01.jpeg,image
 Periyava02,Periyava02.jpeg,image
@@ -86,3 +86,4 @@ Jan2026-Varuvai,Varuvai.ogg,audio,
 Jan2026-Vaarahi,Lalitha01-Varahi.mp3,audio
 HaraHaraSankarare,HaraHaraSankarare.json,text
 ManthraPushpam,ManthraPushpam.json,text
+ThiyanaSlogam,ThiyanaSlogam.json,text
